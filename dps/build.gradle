@@ -1,0 +1,15 @@
+apply plugin: 'groovy'
+apply plugin: 'maven'
+
+apply from: 'gradle_mvn_push.gradle'
+
+repositories {
+    mavenLocal()
+    jcenter()
+    maven { url 'https://repo.gradle.org/gradle/libs-releases' }
+    maven { url 'http://depot.sankuai.com/nexus/content/groups/public/' }
+}
+
+dependencies {
+    compile gradleApi()
+}
